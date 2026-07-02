@@ -1,9 +1,12 @@
 oscheck=$(uname)
 option=$1
 bootchain=$2
-BUILD=Spironolactone-10.1
+BUILD=$(grep "BUILD" verinfo | cut -d':' -f2)
+VERSION=$(grep "VERSION" verinfo | cut -d':' -f2)
+#Spironolactone-10.1
 BRANCH=$(git branch --show-current)
-echo "Welcome to Spironolactone v0.1.1 (Build: "$BUILD-$BRANCH")!"
+
+echo "Welcome to Spironolactone v"$VERSION" (Build: "$BUILD-$BRANCH")!"
 
 if [ "$option" = boot ]; then
     if [ -n "$bootchain" ]; then
@@ -16,7 +19,7 @@ if [ "$option" = boot ]; then
         echo "Loading Devicetree!"
         "$oscheck"/irecovery -f bootchain/"$bootchain"/devicetree.img4
         "$oscheck"/irecovery -c "devicetree"
-        if [ -e bootchain/"$bootchain"/.ramdisk ]; then
+        if [[ "$bootchain" == *"ramdisk" ]]; then
             echo "Loading Ramdisk!"
             "$oscheck"/irecovery -f bootchain/"$bootchain"/ramdisk.img4
             sleep 2
