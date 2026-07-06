@@ -12,7 +12,7 @@ if [ "$option" = boot ]; then
     if [ -n "$bootchain" ]; then
         sleep 3
         echo "Loading iBoot!"
-        "$oscheck"/usbliter8ctl boot bootchain/"$bootchain"/iBoot.patched.bin
+        "$oscheck"/usbliter8_boot bootchain/"$bootchain"/iBoot.patched.bin
         sleep 4
       #  "$oscheck"/irecovery -f bootchain/"$bootchain"/logo.img4
       #  "$oscheck"/irecovery -c "setpicture 0x1"

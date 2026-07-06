@@ -34,3 +34,4 @@ Do *not* ask for an ETA for new features or version support
 - [Cryptic](https://github.com/Cryptiiiic) for iBoot64Patcher fork
 - [opa334](https://github.com/opa334) for TrollStore
 - [OpenAI](https://chat.openai.com/chat) (yes we do apologize, but it's not sploified code) for converting [kerneldiff](https://github.com/mcg29/kerneldiff) into [C](https://github.com/verygenericname/kerneldiff_C)
+- [AldazActivation](https://github.com/AldazActivator) (apologises again for using something from an icloud bypass dev, but it does work and isn't malicous) for usbliter8_boot
