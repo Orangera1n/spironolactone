@@ -16,6 +16,12 @@ if [ "$option" = boot ]; then
         sleep 4
       #  "$oscheck"/irecovery -f bootchain/"$bootchain"/logo.img4
       #  "$oscheck"/irecovery -c "setpicture 0x1"
+      # SEP loading is disabled until further work
+      #  if [[ -e bootchain/$bootchain/sep-firmware.img4 ]]; then
+      #      echo "Loading SEP"
+     #       "$oscheck"/irecovery -f bootchain/"$bootchain"/sep-firmware.img4
+     #       "$oscheck"/irecovery -c sepfirmware
+     #   fi
         echo "Loading Devicetree!"
         "$oscheck"/irecovery -f bootchain/"$bootchain"/devicetree.img4
         "$oscheck"/irecovery -c "devicetree"
