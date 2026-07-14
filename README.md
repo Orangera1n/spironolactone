@@ -13,7 +13,7 @@ I will annunce updates over at https://x.com/_orangera1n and on the afformention
 Do *not* ask for an ETA for new features or version support
 # Prerequsites
 1. A computer running macOS (Linux is not implemented yet, but is likely easy to implement, Windows is *very* unlikely to happen)
-2. A usbliter8 compatible devices (A12, A13)
+2. A usbliter8 compatible device (A12, A13)
 - Note that A12X/Z is not implemented due to lack of offsets, and S4/S5 will likely not be implemented due to tooling reasons and lack of demand.
 - Note that A14+ is extremely unlikely to come in the future.
 3. Common sense
